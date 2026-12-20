@@ -1,0 +1,86 @@
+*{box-sizing:border-box}
+:root{--red:#c62046;--ink:#101c30;--muted:#506078;--line:#dce2eb;scroll-padding-top:86px}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.wrap{width:min(1140px,91%);margin:auto}
+a{color:var(--red);font-weight:650;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #388ce7;outline-offset:4px}
+.skip{position:fixed;top:-80px;background:white;padding:12px;z-index:10}
+.skip:focus{top:0}
+header{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid var(--line)}
+.bar,.row,.brand,nav,.actions,.btn,.card{display:flex;align-items:center;gap:14px}
+.bar,.row{justify-content:space-between}
+.bar{min-height:76px}
+.bar a,.btn,.card,footer a{text-decoration:none;color:inherit}
+.brand{font-size:22px;letter-spacing:-1px;font-weight:800;gap:9px}
+nav{gap:32px}
+nav a,.phone{padding:10px 0;font-size:15px}
+nav a:hover,.phone:hover,.phone i{color:var(--red)}
+#hero,footer{background-color:var(--ink);color:white}
+#hero{padding:clamp(54px,6vw,90px) 0;background-image:linear-gradient(95deg,#081326 8%,rgba(8,19,38,.94) 32%,rgba(8,19,38,.68) 54%,rgba(8,19,38,.1)),url('../img/hero-bg.jpg');background-position:center;background-size:cover}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:1.6px;font-weight:700}
+.eyebrow i{color:#ff728d}
+h1,h2{line-height:1.07;letter-spacing:-.045em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,68px);margin:21px 0}
+h2{font-size:clamp(28px,3vw,40px)}
+p{color:var(--muted);max-width:70ch}
+#hero p{color:#e1e7ef;font-size:18px;max-width:515px;margin:0 0 30px}
+.actions{flex-wrap:wrap}
+.btn{background:var(--red);color:white;border:1px solid transparent;border-radius:10px;padding:14px 22px;font:700 16px/1.35 system-ui;display:inline-flex;justify-content:center;cursor:pointer}
+.btn:hover{background:#a71436}
+.btn:disabled{opacity:.6}
+.outline{background:#101c3055;border-color:#ffffff96}
+.outline:hover{background:#ffffff29}
+.block{padding-block:54px}
+.cards,ol,.split{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px}
+.card{padding:14px;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 10px #10213808;font-size:14px;color:var(--muted);font-weight:400;line-height:1.4}
+.card:hover{border-color:var(--red);box-shadow:0 4px 14px #10213814}
+.card img,.card i{width:76px;height:76px;border-radius:10px;object-fit:cover;flex:none;background:#edf2fa;display:grid;place-items:center;font-size:32px}
+.card img[src*=eltrim]{transform:rotate(-90deg)}
+strong{display:block;color:var(--ink);font-size:18px;margin-bottom:5px}
+.card span{margin-left:auto;color:var(--red);font-size:28px}
+#team p{margin:24px 0 0}
+#services,form{background:#f3f6fa}
+ol{padding:0;list-style:none;counter-reset:step;color:var(--muted);gap:38px;margin-bottom:0}
+li:before{counter-increment:step;content:'0' counter(step);display:block;color:var(--red);font-weight:750;margin-bottom:10px}
+.split{grid-template-columns:1fr 1fr;gap:7%;margin-top:0}
+iframe{border:0;width:100%;height:170px;border-radius:12px}
+form{padding:30px;border-radius:18px;align-self:start}
+label{display:block;font-weight:650;margin-bottom:16px}
+input,textarea{display:block;width:100%;font:400 16px/1.5 system-ui;border:1px solid #afbacb;padding:12px;border-radius:8px;margin-top:5px;color:inherit;resize:vertical}
+[role=status]:not(:empty){margin-top:16px}
+#about{border-top:1px solid var(--line)}
+footer{padding:28px 0;font-size:14px}
+@media(max-width:1020px){
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav{gap:15px}
+}
+@media(max-width:800px){
+:root{scroll-padding-top:110px}
+.bar{flex-wrap:wrap;gap:0;padding-top:10px}
+nav{order:3;width:100%;justify-content:space-between;gap:0}
+nav a,.phone{font-size:14px}
+.brand{font-size:18px}
+.brand svg{width:28px}
+.split,ol{grid-template-columns:100%;gap:25px}
+#hero{background-image:linear-gradient(#081326db,#081326de),url('../img/hero-bg.jpg')}
+.block{padding-block:36px}
+}
+@media(max-width:680px){
+.cards{grid-template-columns:100%;gap:10px;margin-top:18px}
+.card img,.card i{width:62px;height:62px}
+.card{padding:12px}
+.row{align-items:start;flex-wrap:wrap;gap:10px}
+#hero{padding:42px 0}
+#hero p{font-size:16px;margin-bottom:22px}
+.eyebrow{font-size:11px;letter-spacing:1px}
+.actions{gap:10px}
+.actions a,button.btn{width:100%}
+form{padding:18px}
+}
+@media(max-width:380px){
+.brand{font-size:16px;gap:4px}
+.phone,nav a{font-size:13px}
+.phone i{display:none}
+h1{font-size:31px}
+}

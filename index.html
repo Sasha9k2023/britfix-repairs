@@ -24,20 +24,8 @@
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/home.css">
   <!-- Structured Data Markup -->
   <script type="application/ld+json">
   {
@@ -61,11 +49,7 @@
     }
   }
   </script>
-  <style>
-    .price-link{display:inline-flex;align-items:center;gap:18px;background:#c72348;color:white;padding:13px 26px;border-radius:32px;font-weight:700;box-shadow:0 5px 16px #b81e3d24;transition:background .2s}
-    .price-link span{font-size:22px;line-height:1}
-    .price-link:hover,.price-link:focus-visible{color:white;background:#a51c39}
-  </style>
+  
   <script>
     function followOldPriceLink(){
       if(location.hash === '#prices' || location.hash === '#marine-electronics')
@@ -77,434 +61,118 @@
 </head>
 
 <body>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top">
-    <div class="container d-flex align-items-center justify-content-between">
-
-      <h1 class="logo"><a href="index.html">BRITFIX REPAIRS</a></h1>
-
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#services">Services</a></li>
-          <li><a class="nav-link scrollto" href="#team">Devices</a></li>
-          <li><a class="nav-link" href="prices.html">Prices</a></li>
-          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav>
-
+<a class="skip" href="#team">Skip to repair categories</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#hero"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#cf2046"/><path d="M5 18h6l3-9 6 18 4-13 2 4h5" fill="none" stroke="white" stroke-linejoin="round" stroke-width="2.6"/></svg>Britfix Repairs</a>
+  <nav aria-label="Main"><a href="#team">Repairs</a><a href="prices.html">Prices</a><a href="#services">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="phone" href="tel:+447379447387"><i class="bi bi-telephone-fill"></i> 07379 447387</a>
+</div></header>
+<main>
+<section id="hero">
+  <div class="wrap">
+    <div class="eyebrow"><i class="bi bi-geo-alt"></i> London &nbsp; / &nbsp; UK-wide postal repairs</div>
+    <h1>Audio &amp; caravan<br>electronics repair</h1>
+    <p>From silent subwoofers to faulty caravan chargers, we repair electronics at component level. Post your device or arrange a London drop-off.</p>
+    <div class="actions">
+      <a class="btn" href="#team">Find your repair <span>↓</span></a>
+      <a class="btn outline" href="https://wa.me/447379447387"><i class="bi bi-whatsapp"></i> WhatsApp us</a>
     </div>
-  </header>
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero">
-    <div class="hero-container">
-      <h3>Welcome to the Official Website of Britfix Repairs</h3>
-      <h1>Professional Electronic Repair Services</h1>
-      <h2>Audio &amp; Caravan Electronics Specialists — Component-Level Repair</h2>
-      <div style="max-width: 800px; margin: 0 auto; text-align: justify; color: white; font-size: 20px;">
-        <p>We provide expert component-level repairs for subwoofers, amplifiers, caravan chargers, control panels, and PowrTouch mover systems. Based in London, with fast and affordable UK-wide mail-in service.</p>
-      </div>
-      <a href="#about" class="btn-get-started scrollto">Get Started</a>
-    </div>
-  </section>
-
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
-          <h3>Learn More <span>About Us</span></h3>
-          <p>At Britfix Repairs, we specialise in what others can’t fix — complex repairs at the component level. Whether it’s a blown subwoofer, a dead amplifier, or a caravan charger that won’t power up, we bring equipment back to life quickly and cost-effectively. We’re trusted by hundreds of customers across eBay, Trustpilot, and Google, with excellent ratings and fast turnaround.</p>
-        </div>
-
-        <h3 style="text-align: center; font-weight: bold; font-size: 24px; margin-bottom: 20px;">Our Core Services</h3>
-
-        <div style="display: flex; justify-content: center; gap: 40px; max-width: 600px; margin: 0 auto; flex-wrap: wrap;">
-          <div style="text-align: left;">
-            <h4 style="margin-bottom: 8px; font-size: 22px; font-weight: bold;">Caravan Electronics:</h4>
-            <ul style="padding-left: 18px; margin: 0; line-height: 1.5;">
-              <li>12V/240V chargers</li>
-              <li>Control panels</li>
-              <li>PowrTouch movers</li>
-            </ul>
-          </div>
-
-          <div style="text-align: left;">
-            <h4 style="margin-bottom: 8px; font-size: 22px; font-weight: bold;">Audio Equipment Repairs:</h4>
-            <ul style="padding-left: 18px; margin: 0; line-height: 1.5;">
-              <li>Subwoofers</li>
-              <li>Amplifiers, Hi-Fi and PA systems</li>
-              <li>DJ and sound equipment</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <h3>We Offer Professional <span>Repair Services</span></h3>
-          <p>Contact us today to receive a free consultation and repair cost estimate. We are always ready to help you restore your device to full functionality.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bxl-dribbble"></i></div>
-              <h4 class="title"><a href="#contact">Diagnosis</a></h4>
-              <p class="description">Our technicians perform a thorough inspection of the device to determine the issue and its root cause.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-file"></i></div>
-              <h4 class="title"><a href="#contact">Repair Estimate</a></h4>
-              <p class="description">Once the issue is identified, we provide a detailed repair estimate including the cost and expected turnaround time.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-tachometer"></i></div>
-              <h4 class="title"><a href="#contact">Repair Work</a></h4>
-              <p class="description">We begin the repair work only after the estimate is approved. We use quality replacement parts and professional equipment.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-world"></i></div>
-              <h4 class="title"><a href="#contact">Customer Review</a></h4>
-              <p class="description">When the repair is completed, we inform the customer and ask them to check the device to confirm they are satisfied.</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======= CTA Section ======= -->
-    <section id="cta" class="cta">
-      <div class="container">
-        <div style="text-align: center;">
-          <h3>Why Choose Britfix?</h3>
-          <ul style="list-style: none; padding: 0; display: inline-block; text-align: left; font-size: 18px; color: white; font-weight: 500; line-height: 1.6;">
-            <li>✅ Experienced, professional technicians</li>
-            <li>✅ Quality parts and thorough diagnostics</li>
-            <li>✅ Quick turnaround and competitive pricing</li>
-            <li>✅ Transparent communication — no hidden costs</li>
-            <li>✅ Trusted by hundreds of customers across the UK</li>
-          </ul>
-          <div style="text-align: center; margin-top: 20px;">
-            <a class="cta-btn" href="#contact">Book Your Repair Now</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Devices Section ======= -->
-    <section id="team" class="team">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Devices</h2>
-          <h3>Repair <span>Devices</span></h3>
-          <p>We repair a wide range of electronic devices, including:</p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-              <div class="member">
-                <div class="member-img">
-                  <img src="assets/img/team/power-touch.jpg" class="img-fluid" alt="Caravan PSU & Charger Repairs" style="object-fit:cover;width:100%;height:300px;">
-                </div>
-                <div class="member-info" style="color:#333333;">
-                 <h4 style="color:#e43c5c;">
-  <a href="Caravan-Mover-Repairs.html" style="color:#e43c5c;text-decoration:none;">
-Caravan Motor Movers
-</a>
-
-  &amp;
-
- <a href="Caravan-Charger-Repairs.html" style="color:#e43c5c;text-decoration:none;">
-  PSU Charger Repairs
-  </a>
-  </h4>
-                  <span>We repair caravan and motorhome power supply units, battery chargers and control modules. Postal repair available UK-wide.</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-            <a href="Audio-Equipment-Repairs.html" style="text-decoration:none;color:inherit;display:block;width:100%;">
-              <div class="member">
-                <div class="member-img">
-                  <img src="assets/img/team/qsc-zlx-repairs.jpg" class="img-fluid" alt="Audio Equipment Repairs" style="object-fit:cover;width:100%;height:300px;">
-                </div>
-                <div class="member-info" style="color:#333333;">
-                  <h4 style="color:#e43c5c;">Audio Equipment Repairs</h4>
-                  <span>We repair speakers, amplifiers, mixers and PA systems including Bose, Sony, QSC, ZLX and more.</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-            <a href="HiFi-Audio-Repairs.html" style="text-decoration:none;color:inherit;display:block;width:100%;">
-              <div class="member">
-                <div class="member-img">
-                  <img src="assets/img/hifi-audio.jpg" class="img-fluid" alt="Hi-Fi & High-End Audio Repairs" style="object-fit:cover;width:100%;height:300px;">
-                </div>
-                <div class="member-info" style="color:#333333;">
-                  <h4 style="color:#e43c5c;">Hi-Fi &amp; High-End Audio Repairs</h4>
-                  <span>We repair amplifiers, receivers, DACs, speakers, subwoofers and Hi-Fi separates. Experienced with Cambridge Audio, Tannoy, Wharfedale, DALI, Marantz, Denon, NAD, Arcam, KEF and many others.</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
- <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-
-  <a href="Sony-Radio-Repairs.html"
-     style="text-decoration:none;color:inherit;display:block;width:100%;">
-
-    <div class="member">
-
-      <div class="member-img">
-        <img src="assets/img/team/sony-radios.png"
-             class="img-fluid"
-             alt="Sony Shortwave Radio Repairs"
-             style="width:100%;height:300px;object-fit:cover;">
-      </div>
-
-      <div class="member-info" style="color:#333333;">
-        <h4 style="color:#e43c5c;">Sony Shortwave Radio Repairs</h4>
-
-        <span>
-          Professional repair service for Sony ICF-SW55, ICF-SW77,
-          ICF-SW100, ICF-PRO80 and ICF-SW1 shortwave radios.
-          We replace leaking capacitors, repair power and audio faults,
-          and upgrade failed LCD backlights to energy-efficient LEDs.
-          Postal repairs available throughout the UK.
-        </span>
-
-      </div>
-
-    </div>
-
-  </a>
-
-</div>
-
-<div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-  <a href="lakeland-drysoon-pcb-repair.html" style="text-decoration:none;color:inherit;display:block;width:100%;">
-    <div class="member">
-      <div class="member-img"><img src="assets/img/lakeland-drysoon-pcb.webp" class="img-fluid" alt="Lakeland Dry:Soon timer module" style="width:100%;height:300px;object-fit:contain;"></div>
-      <div class="member-info" style="color:#333333;">
-        <h4 style="color:#e43c5c;">Lakeland Dry:Soon Heated Airer PCB Repair</h4>
-        <span>Postal repair of your heated clothes airer’s timer and control board for £24.99.</span>
-      </div>
-    </div>
-  </a>
-</div>
-
-<div class="col-lg-3 col-md-6 d-flex align-items-stretch">
-  <a href="eltrim-trim-tab-controller-repair.html" style="text-decoration:none;color:inherit;display:block;width:100%;">
-    <div class="member">
-      <div class="member-img"><div style="position:relative;overflow:hidden;aspect-ratio:2/1;filter:brightness(1.15) contrast(1.06)"><img src="assets/img/eltrim-trim-tab-controllers.webp" alt="Eltrim controllers with square buttons on the left and round buttons on the right" style="position:absolute;left:50%;top:27%;width:75%;height:auto;max-width:none;transform:translate(-50%,-50%) rotate(-90deg)"></div></div>
-      <div class="member-info" style="color:#333333;">
-        <h4 style="color:#e43c5c;">Marine Electronics Repairs</h4>
-        <span>Eltrim trim tab controller repair for £54.99. Compare the two button styles and book on eBay.</span>
-      </div>
-    </div>
-  </a>
-</div>
-
-      </div>
-        <div class="text-center mt-3">
-          <a id="prices" class="price-link" href="prices.html">View repair prices <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          <h3>Contact <span>Us</span></h3>
-          <p>We also have a physical location where you can bring your electronic device for repair.</p>
-        </div>
-
-        <div>
-          <iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d51.397358!3d-0.1006544,18!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760497d778d425%3A0x9cf5a25a9cf6d95a!2sLondon%2C+CR7+7AW%2C+United+Kingdom!5e0!3m2!1sen!2suk!4v1646463048334" frameborder="0" allowfullscreen></iframe>
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>London, CR7 7AW, United Kingdom</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>isound.vol@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Phone / WhatsApp:</h4>
-                <p>07379 447387</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-8 mt-5 mt-lg-0">
-            <form action="https://formspree.io/f/myzepwkb" method="POST" class="php-email-form" onsubmit="return handleSubmit(event)">
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
-                </div>
-              </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading" style="display: none;">Loading...</div>
-                <div class="error-message" style="color: red; display: none;">Something went wrong. Please try again.</div>
-                <div class="sent-message" style="color: green; display: none;">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center">
-                <button type="submit">Send Message</button>
-              </div>
-            </form>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Elfsight Google Reviews -->
-    <script src="https://static.elfsight.com/platform/platform.js" async></script>
+  </div>
+</section>
+<section class="wrap block" id="team">
+  <div class="row"><h2>What needs repairing?</h2><a href="prices.html">View all prices →</a></div>
+  <div class="cards">
+    <a class="card" href="Audio-Equipment-Repairs.html">
+      <img src="assets/img/team/qsc-zlx-repairs.jpg" alt="" loading="lazy">
+      <div><strong>Audio & PA</strong>Active speakers, mixers and amps</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="HiFi-Audio-Repairs.html">
+      <img src="assets/img/hifi-audio.jpg" alt="" loading="lazy">
+      <div><strong>Hi-Fi & subwoofers</strong>Receivers, DACs and home audio</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="Caravan-Charger-Repairs.html">
+      <img src="assets/img/team/chargers.jpg" alt="" loading="lazy">
+      <div><strong>Caravan chargers</strong>Motorhome PSUs and control panels</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="Caravan-Mover-Repairs.html">
+      <img src="assets/img/team/power-touch.jpg" alt="" loading="lazy">
+      <div><strong>Caravan movers</strong>PowrTouch motor mover systems</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="Sony-Radio-Repairs.html">
+      <img src="assets/img/team/sony-radios.png" alt="" loading="lazy">
+      <div><strong>Sony radios</strong>ICF shortwave receivers</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="lakeland-drysoon-pcb-repair.html">
+      <img src="assets/img/lakeland-drysoon-pcb.webp" alt="" loading="lazy">
+      <div><strong>Heated airers</strong>Lakeland Dry:Soon timer boards</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="eltrim-trim-tab-controller-repair.html">
+      <img src="assets/img/eltrim-trim-tab-controllers.webp" alt="" loading="lazy">
+      <div><strong>Marine electronics</strong>Eltrim trim tab controllers</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="prices.html#laptops">
+      <i class="bi bi-laptop"></i>
+      <div><strong>Laptops</strong>View laptop repair prices</div><span aria-hidden="true">›</span>
+    </a>
+    <a class="card" href="prices.html#gaming">
+      <i class="bi bi-controller"></i>
+      <div><strong>Games consoles</strong>View console repair prices</div><span aria-hidden="true">›</span>
+    </a>
+  </div>
+  <p>Can’t find your model? <a href="#contact">Ask for a free estimate →</a></p>
+</section>
+<section id="services"><div class="wrap block">
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Tell us about the fault</strong>Send the model and symptoms. A photo of the label on WhatsApp helps us identify the right version.</li>
+    <li><strong>Arrange delivery</strong>We’ll confirm what to send and where. You can also arrange a drop-off in London.</li>
+    <li><strong>Approve your quote</strong>We diagnose the fault and confirm the price and turnaround. Work starts with your approval.</li>
+  </ol>
+</div></section>
+<section id="contact" class="wrap block split">
+  <div id="cta">
+    <h2>Get a repair estimate</h2>
+    <p>Send a photo on WhatsApp, call us or use the form.</p>
+    <a class="btn" href="https://wa.me/447379447387"><i class="bi bi-whatsapp"></i> WhatsApp us</a>
+    <p><a href="tel:+447379447387">07379 447387</a><br><a href="mailto:isound.vol@gmail.com">isound.vol@gmail.com</a></p>
+    <strong>London, CR7 7AW</strong>
+    <p>Please contact us before visiting or posting equipment.</p>
+    <iframe title="Britfix Repairs location in London" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d51.397358!3d-0.1006544,18!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760497d778d425%3A0x9cf5a25a9cf6d95a!2sLondon%2C+CR7+7AW%2C+United+Kingdom!5e0!3m2!1sen!2suk!4v1646463048334" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <form action="https://formspree.io/f/myzepwkb" method="post">
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Device and model<input name="subject" placeholder="e.g. Mackie SRM450v2" required></label>
+    <label>What’s wrong?<textarea name="message" rows="4" required></textarea></label>
+    <button class="btn">Send enquiry →</button>
+    <div role="status"></div>
+  </form>
+</section>
+<section id="about" class="wrap block">
+  <h2>About Britfix Repairs</h2>
+  <p>We’re a London workshop specialising in component-level repairs for audio equipment and caravan electronics across the UK. <a href="https://uk.trustpilot.com/review/britfix-repairs.co.uk">Read our Trustpilot reviews ↗</a></p>
+  <script src="https://static.elfsight.com/platform/platform.js" async></script>
     <div class="elfsight-app-efbab41c-2055-4b80-b3a7-50609145f085" data-elfsight-app-lazy></div>
-
-  </main>
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="footer-top">
-      <div class="container">
-        <div class="row">
-
-          <div class="col-lg-3 col-md-6 footer-contact">
-            <h3>CONTACT INFO</h3>
-            <p>
-              London<br>
-              CR7 7AW<br>
-              United Kingdom<br><br>
-              <strong>WhatsApp &amp; SMS:</strong> 07379 447387<br>
-              <strong>Email:</strong> isound.vol@gmail.com<br>
-            </p>
-
-            <!-- TrustBox widget - Review Collector -->
-            <div class="trustpilot-widget" data-locale="en-GB" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="67bb6b2ac71349483950f685" data-style-height="52px" data-style-width="100%">
-              <a href="https://uk.trustpilot.com/review/britfix-repairs.co.uk" target="_blank" rel="noopener">Trustpilot</a>
-            </div>
-            <!-- End TrustBox widget -->
-          </div>
-
-          <div class="col-lg-2 col-md-6 footer-links">
-            <h4>Useful Links</h4>
-            <ul>
-              <li><i class="bx bx-chevron-right"></i> <a href="#hero">Home</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#about">About us</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#services">Services</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#contact">Contact</a></li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </div>
-
-    <div class="container d-md-flex py-4">
-      <div class="me-md-auto text-center text-md-start">
-        <div class="copyright">
-          &copy; 2024 <strong><span>Britfix Repairs Limited</span></strong>.
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <script>
-    function handleSubmit(event) {
-      event.preventDefault();
-
-      const form = event.target;
-      const formData = new FormData(form);
-
-      form.querySelector('.loading').style.display = 'block';
-      form.querySelector('.error-message').style.display = 'none';
-      form.querySelector('.sent-message').style.display = 'none';
-
-      fetch(form.action, {
-        method: form.method,
-        body: formData,
-        headers: { 'Accept': 'application/json' }
-      }).then(response => {
-        form.querySelector('.loading').style.display = 'none';
-        if (response.ok) {
-          form.querySelector('.sent-message').style.display = 'block';
-          form.reset();
-        } else {
-          form.querySelector('.error-message').style.display = 'block';
-        }
-      }).catch(() => {
-        form.querySelector('.loading').style.display = 'none';
-        form.querySelector('.error-message').style.display = 'block';
-      });
-
-      return false;
-    }
-  </script>
-
-  <script src="assets/js/main.js"></script>
-
+</section>
+</main>
+<footer><div class="wrap row">© Britfix Repairs Limited <a href="#hero">Back to top ↑</a></div></footer>
+<script>
+const enquiry = document.querySelector('#contact form')
+enquiry.addEventListener('submit', async event => {
+  event.preventDefault()
+  const button = enquiry.querySelector('button')
+  const status = enquiry.querySelector('[role=status]')
+  button.disabled = true
+  status.textContent = 'Sending…'
+  try {
+    const response = await fetch(enquiry.action, {method:'POST',body:new FormData(enquiry),headers:{Accept:'application/json'}})
+    if (!response.ok) throw Error()
+    status.textContent = 'Thank you. Your enquiry has been sent.'
+    enquiry.reset()
+  } catch {
+    status.textContent = 'Could not confirm delivery. Please try again or contact us on WhatsApp.'
+  } finally { button.disabled = false }
+})
+</script>
 </body>
-
 </html>
