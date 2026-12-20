@@ -164,7 +164,10 @@
               <tr><td style="text-align: left;"><a href="mackie-profx8-mixer-repair.html">Mackie ProFX8 Mixer Repair</a></td><td>£120</td><td>Mixer board repair only. Additional work quoted separately.</td></tr>
               <tr><td style="text-align: left;"><a href="markbass-combo-head-ii-repair.html">Markbass Combo Head II Bass Amplifier</a></td><td>£120</td><td>Amplifier board repair only. We’ll quote separately for other damaged parts.</td></tr>
               <tr><td style="text-align: left;"><a href="laney-lionheart-lf60-112-repair.html">Laney Lionheart Foundry LF60-112 Guitar Amp Repair</a></td><td>£75</td><td>Amplifier board repair only. We’ll quote separately for other damaged parts.</td></tr>
-              <tr><td style="text-align: left;"><a href="naim-mu-so-1st-gen-no-power-repair.html">Naim Mu-so 1st Gen – No Power Repair</a></td><td>£130</td><td>First generation only</td></tr>
+              <tr><td style="text-align: left;" data-models="Bose Wave AWRCC1 AWRCC2 AWRCC3 AWRCC4 AWRCC5 AWRCC6 AWRCC7"><a href="bose-wave-awrcc1-7-repair.html">Bose Wave AWRCC 1–7 – No power or blank display</a></td><td>£65</td><td>Complete Bose Wave system</td></tr>
+<tr><td style="text-align: left;" data-models="Bose Acoustimass 300 Bose Bass Module 300 Bose Bass Module 500 Bose Bass Module 700"><a href="bose-bass-module-300-500-700-repair.html">Bose Bass Module 300 / 500 / 700 – Subwoofer no-power repair</a></td><td>£60</td><td>Amplifier board only</td></tr>
+<tr><td style="text-align: left;" data-models="Bose Acoustimass 300 Bose Bass Module 300 Bose Bass Module 500 Bose Bass Module 700"><a href="bose-bass-module-300-500-700-repair.html">Bose Bass Module 300 / 500 / 700 – Subwoofer no-power repair</a></td><td>£100</td><td>Complete subwoofer</td></tr>
+<tr><td style="text-align: left;"><a href="naim-mu-so-1st-gen-no-power-repair.html">Naim Mu-so 1st Gen – No Power Repair</a></td><td>£130</td><td>First generation only</td></tr>
 <tr><td style="text-align: left;"><a href="sony-str-313l-receiver-repair.html">Sony STR-313L Stereo Receiver Repair</a></td><td>£150</td><td>Receiver board repair only. Additional work quoted separately.</td></tr>
               <tr><td style="text-align: left;"><a href="cambridge-audio-blu-ray-player-repair.html">Cambridge Audio Blu-ray Player Repair (SMPS-4 / BD2)</a></td><td>£120</td><td>Board repair only. Replacement drive parts quoted separately.</td></tr>
               <tr><td style="text-align: left;">Tivoli Audio Model DAB/DAB+</td><td>£59.99</td><td></td></tr>
@@ -222,7 +225,8 @@
               <tr><td style="text-align: left;"><a href="Caravan-Mover-Repairs.html#remote">Powrtouch EVO Caravan Mover Remote Control</a></td><td>£79.99</td><td>Per handset</td></tr>
               <tr><td style="text-align: left;">Caravan PSU Battery Charger PS276-1-BC/PS167</td><td>£59.99</td><td></td></tr>
               <tr><td style="text-align: left;">Caravan PSU Battery Charger PS301/PS306</td><td>£79.99</td><td></td></tr>
-              <tr><td style="text-align: left;">ZIG X2/X3/X-7/X70/X80 Caravan Leisure Charger</td><td>£71.99</td><td></td></tr>
+              <tr><td style="text-align: left;" data-models="Sargent EC155 Sargent EC175 Sargent EC176"><a href="sargent-ec155-ec175-ec176-pcb-repair.html">Sargent EC155 / EC175 / EC176 – Power and fuse board repair</a></td><td>£60</td><td>Power and fuse PCB only</td></tr>
+<tr><td style="text-align: left;">ZIG X2/X3/X-7/X70/X80 Caravan Leisure Charger</td><td>£71.99</td><td></td></tr>
             </tbody>
           </table>
     </div>
@@ -301,7 +305,7 @@
     for(const group of groups){
       let matches = 0
       for(const row of group.querySelectorAll('tbody tr')){
-        row.hidden = !normalise(row.cells[0].textContent).includes(term)
+        row.hidden = !normalise(row.cells[0].textContent + ' ' + (row.cells[0].dataset.models || '')).includes(term)
         if(!row.hidden) matches++
       }
       group.hidden = !matches || !!category.value && category.value !== group.id
