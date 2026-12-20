@@ -26,7 +26,7 @@
   <link href="assets/img/apple-touch-icon.png?v=britfix2" rel="apple-touch-icon">
 
   <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/home.css?v=boards1">
   <!-- Structured Data Markup -->
   <script type="application/ld+json">
   {
@@ -104,14 +104,21 @@
       <img src="assets/img/team/sony-radios.png" alt="" loading="lazy">
       <div><strong>Sony radios</strong>ICF shortwave receivers</div><span aria-hidden="true">›</span>
     </a>
-    <a class="card" href="lakeland-drysoon-pcb-repair.html">
-      <img src="assets/img/lakeland-drysoon-pcb.webp" alt="" loading="lazy">
-      <div><strong>Heated airers</strong>Lakeland Dry:Soon timer boards</div><span aria-hidden="true">›</span>
-    </a>
-    <a class="card" href="eltrim-trim-tab-controller-repair.html">
-      <img src="assets/img/eltrim-trim-tab-controllers.webp" alt="" loading="lazy">
-      <div><strong>Marine electronics</strong>Eltrim trim tab controllers</div><span aria-hidden="true">›</span>
-    </a>
+    <details id="control-boards" class="board-menu">
+      <summary class="card">
+        <i class="bi bi-cpu" aria-hidden="true"></i>
+        <span class="board-label"><strong>Control boards &amp; panels</strong>Dry:Soon heated airers &amp; Eltrim marine controls</span>
+        <span class="chevron" aria-hidden="true">›</span>
+      </summary>
+      <a href="lakeland-drysoon-pcb-repair.html">
+        <img src="assets/img/lakeland-drysoon-pcb.webp" alt="" loading="lazy" width="50" height="50">
+        <span>Lakeland Dry:Soon<br>Heated airer timer board <b>£24.99</b></span>
+      </a>
+      <a href="eltrim-trim-tab-controller-repair.html">
+        <img src="assets/img/eltrim-trim-tab-controllers.webp" alt="" loading="lazy" width="50" height="50">
+        <span>Eltrim<br>Marine trim tab controller <b>£54.99</b></span>
+      </a>
+    </details>
     <a class="card" href="prices.html#laptops">
       <i class="bi bi-laptop"></i>
       <div><strong>Laptops</strong>View laptop repair prices</div><span aria-hidden="true">›</span>
@@ -159,6 +166,11 @@
 </main>
 <footer><div class="wrap row">© Britfix Repairs Limited <a href="#hero">Back to top ↑</a></div></footer>
 <script>
+function showControlBoards(){
+  if (location.hash === '#control-boards') document.getElementById('control-boards').open = true
+}
+showControlBoards()
+addEventListener('hashchange',showControlBoards)
 const enquiry = document.querySelector('#contact form')
 enquiry.addEventListener('submit', async event => {
   event.preventDefault()

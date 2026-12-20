@@ -36,9 +36,9 @@ p{color:var(--muted);max-width:70ch}
 .card{padding:14px;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 10px #10213808;font-size:14px;color:var(--muted);font-weight:400;line-height:1.4}
 .card:hover{border-color:var(--red);box-shadow:0 4px 14px #10213814}
 .card img,.card i{width:76px;height:76px;border-radius:10px;object-fit:cover;flex:none;background:#edf2fa;display:grid;place-items:center;font-size:32px}
-.card img[src*=eltrim]{transform:rotate(-90deg)}
+.board-menu img[src*=eltrim]{transform:rotate(-90deg)}
 strong{display:block;color:var(--ink);font-size:18px;margin-bottom:5px}
-.card span{margin-left:auto;color:var(--red);font-size:28px}
+.card > span:not(.board-label){margin-left:auto;color:var(--red);font-size:28px}
 #team p{margin:24px 0 0}
 #services,form{background:#f3f6fa}
 ol{padding:0;list-style:none;counter-reset:step;color:var(--muted);gap:38px;margin-bottom:0}
@@ -84,3 +84,23 @@ form{padding:18px}
 .phone i{display:none}
 h1{font-size:31px}
 }
+
+.board-menu{align-self:start;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 10px #10213808}
+.board-menu:hover,.board-menu[open]{border-color:var(--red)}
+.board-menu summary.card{cursor:pointer;list-style:none;border:0;box-shadow:none}
+.board-menu summary::-webkit-details-marker{display:none}
+.board-menu .chevron{transform:rotate(90deg)}
+.board-menu[open] .chevron{transform:rotate(-90deg)}
+.board-menu a{display:flex;align-items:center;gap:12px;margin:0 12px;padding:14px 0;border-top:1px solid var(--line);font-size:14px;color:var(--ink);text-decoration:none}
+.board-menu a:hover{text-decoration:underline}
+.board-menu a img{object-fit:contain;border-radius:6px;flex:none}
+.board-menu b{display:block;color:var(--red)}
+.cards{align-items:start}
+@media(min-width:1180px){
+  .cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cards .card{flex-wrap:wrap;gap:8px;min-height:188px;align-content:flex-start;position:relative}
+  .cards .card img,.cards .card i{width:56px;height:56px}
+  .cards .card div,.board-label{width:100%}
+  .cards .card > span[aria-hidden]{position:absolute;right:20px;top:18px}
+}
+@media(min-width:681px) and (max-width:1179px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
